@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004516-A96A-ErdosRothschildBookSizePowerLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b832e3a35a2b380275aec8dff81a24fe1353352faa5f7ad090afd2ae48e7ae2f",
+      "source": {
+        "revision": "909c0594f5ed5ab0b6df5d0cd4dfdd320ee998c8",
+        "path": "README.md",
+        "sha256": "e69d30fdccd547b1e90ec344653bce681e69522ca5e6127cba1cf9740390805b",
+        "authors": [
+          "Paul Erdős",
+          "Bruce Rothschild"
+        ],
+        "locator": "Erdős (1987), page 226, problem 11. Problem 80, first growth question in the main statement, immediately after the request for an estimate.",
+        "prior_credit": "Paul Erdős posed the question in print and credited Bruce Rothschild as co-proposer. Jacob Fox and Po-Shen Loh disproved the power lower bound with graphs whose largest book has subpolynomial size at each fixed positive density below one quarter."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed real $0<c<1/2$, do there exist an exponent $\\varepsilon=\\varepsilon(c)>0$ and a positive integer $N=N(c)$ such that $f_c(n)>n^\\varepsilon$ for every integer $n\\ge N$?",
+          "title": "Erdős–Rothschild question on a power lower bound for book size in triangle-covered graphs",
+          "value": "This asks whether a fixed edge density and triangle coverage force a polynomial number of triangles on some edge. A counterexample at one fixed density settles the universal question."
+        },
+        "zh": {
+          "statement": "对每个固定实数 $0<c<1/2$，是否存在指数 $\\varepsilon=\\varepsilon(c)>0$ 和正整数 $N=N(c)$，使得对每个整数 $n\\ge N$ 都有 $f_c(n)>n^\\varepsilon$？",
+          "title": "埃尔德什–罗斯柴尔德关于三角形覆盖图中书大小幂次下界的问题",
+          "value": "本题问固定边密度和三角形覆盖能否迫使某条边属于幂次量级的多个三角形。在一个固定密度下构造反例即可否证全称命题。"
+        }
+      }
+    }
+  }
 }
